@@ -1,0 +1,10 @@
+2025-11-21T09:12:33 action=allow srcip=10.0.1.15 dstip=8.8.8.8 srcport=51423 dstport=53 policyid=1 app=dns
+2025-11-21T09:12:35 action=deny srcip=10.0.1.44 dstip=45.77.12.3 srcport=51502 dstport=22 policyid=3 app=ssh
+2025-11-21T09:12:39 action=allow srcip=10.0.2.11 dstip=151.101.1.69 srcport=51200 dstport=443 policyid=2 app=https
+2025-11-21T09:12:40 action=deny srcip=10.0.3.88 dstip=34.98.120.4 srcport=51990 dstport=3389 policyid=4 app=rdp
+2025-11-21T09:12:45 action=allow srcip=10.0.1.15 dstip=8.8.4.4 srcport=51423 dstport=53 policyid=1 app=dns
+2025-11-21T09:12:48 action=deny srcip=10.0.3.88 dstip=34.98.120.4 srcport=51992 dstport=3389 policyid=4 app=rdp
+2025-11-21T09:12:51 action=allow srcip=10.0.2.11 dstip=151.101.1.69 srcport=51205 dstport=443 policyid=2 app=https
+2025-11-21T09:12:58 action=deny srcip=10.0.5.22 dstip=185.199.110.153 srcport=52010 dstport=445 policyid=5 app=smb
+2025-11-21T09:13:02 action=allow srcip=10.0.4.31 dstip=172.217.18.14 srcport=51310 dstport=443 policyid=2 app=https
+2025-11-21T09:13:07 action=deny srcip=10.0.5.22 dstip=185.199.110.153 srcport=52013 dstport=445 policyid=5 app=smb

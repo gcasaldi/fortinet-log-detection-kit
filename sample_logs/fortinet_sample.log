@@ -1,0 +1,3 @@
+2025-11-21T10:15:03 action=deny srcip=10.0.0.5 dstip=8.8.8.8 srcport=51542 dstport=22 policyid=3 app=ssh
+2025-11-21T10:16:10 action=allow srcip=10.0.0.6 dstip=1.1.1.1 srcport=51543 dstport=80 policyid=2 app=http
+2025-11-21T11:00:00 action=deny srcip=192.168.1.10 dstip=10.0.0.1 srcport=44444 dstport=3389 policyid=5 app=rdp
